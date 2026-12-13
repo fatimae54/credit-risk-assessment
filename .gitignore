@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+data/raw/*.xls
+data/raw/*.xlsx
+data/raw/*.csv
+models/*.joblib
